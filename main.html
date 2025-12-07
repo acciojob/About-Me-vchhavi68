@@ -1,1 +1,113 @@
-
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Chhavi Verma - Profile</title>
+  <link rel="stylesheet" href="styles.css">  
+	<style>
+		body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #f9f9f9;
+}
+.container {
+  display: flex;
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: white;
+  border: 1px solid #ccc;
+}
+.left {
+  flex: 1;
+  padding: 20px;
+  border-right: 1px solid #ccc;
+  text-align: center;
+}
+.left img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+}
+.left h2 {
+  margin: 10px 0 5px;
+}
+.left h3 {
+  margin: 5px 0 20px;
+  color: #666;
+  font-size: 1.1em;
+}
+.left p {
+  margin: 5px 0;
+}
+.skills p {
+  margin: 15px 0 5px;
+  font-weight: bold;
+}
+.progress-container {
+  width: 100%;
+  background-color: #e0e0e0;  
+  border-radius: 5px;
+  overflow: hidden;
+}
+.progress-bar {
+  height: 15px;
+  background-color: #4CAF50;  
+}
+.right {
+  flex: 2;
+  padding: 20px;
+}
+.right h2 {
+  margin-top: 0;
+  color: #333;
+}
+.right p {
+  line-height: 1.5;
+  color: #333;
+}
+@media (max-width: 600px) {
+  .container { 
+    flex-direction: column; 
+  }
+  .left { 
+    border-right: none; 
+    border-bottom: 1px solid #ccc; 
+  }
+}
+	</style>
+	
+</head>
+<body>
+  <div class="container">
+    <div class="left">
+      <img src="https://via.placeholder.com/150" alt="Profile Picture">
+      <h2>Chhavi Verma</h2>
+      <h3>Software Developer</h3>
+      <p>Email: <a href="mailto:vchhavi68@gmail.com">vchhavi68@gmail.com</a></p>
+      <div class="skills">
+        <p>React, CSS, JavaScript</p>
+        <div class="progress-container">
+          <div class="progress-bar" style="width: 96%;"></div>
+        </div>
+        <p>NodeJS, MongoDB</p>
+        <div class="progress-container">
+          <div class="progress-bar" style="width: 90%;"></div>
+        </div>
+        <p>C/C++, Python, Batch</p>
+        <div class="progress-container">
+          <div class="progress-bar" style="width: 99%;"></div>
+        </div>
+        <p>AWS, Hadoop</p>
+        <div class="progress-container">
+          <div class="progress-bar" style="width: 93%;"></div>
+        </div>
+      </div>
+    </div>
+    <div class="right">
+      <h2>About me</h2>
+      <p>I am a self-starter with a passion to adapt and evangelize new technologies. I have a passion for software development with a diverse skillset ranging from the MERN stack to a stronghold on data structures and algorithms. I like to tackle complex challenges head-on to deliver technically sound solutions with optimum efficiency. I believe that magic is possible with a blend of imagination, hard work, and passion. Most of all, I believe in determination and honest efforts to enhance my skills in order to contribute to the growth of society.</p>
+    </div>
+  </div>
+</body>
+</html>
